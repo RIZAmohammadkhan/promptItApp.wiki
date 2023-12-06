@@ -6,4 +6,4 @@ For information on the latest updates and changes, check out the release notes f
 
 ## Support
 
-If you need help with Prompt-It, please reach out to support@example.com.
+If you need help with Prompt-It, please reach out to developer
