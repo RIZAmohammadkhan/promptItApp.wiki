@@ -13,5 +13,4 @@ To install Prompt-It on your Android device:
 
 After installing Prompt-It:
 1. Open the app on your device.
-2. Grant any necessary permissions requested by the app.
-3. Begin by creating your first prompt.
+2. Begin by creating your first prompt.
