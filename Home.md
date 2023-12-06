@@ -4,11 +4,10 @@
 Welcome to the Prompt-It app wiki! This is your starting point for learning everything about Prompt-It, from how to use it to how to contribute.
 
 ## Table of Contents
-- [Getting Started](https://github.com/RIZAmohammadkhan/promptItApp/wiki/Getting-Started)
-- [Usage Guide](https://github.com/RIZAmohammadkhan/promptItApp/wiki/Usage-Guide)
+- [Getting Started](https://github.com/RIZAmohammadkhan/promptItApp/wiki/Getting%E2%80%90Started)
+- [Usage Guide](https://github.com/RIZAmohammadkhan/promptItApp/wiki/User-guide)
 - [Contribution Guidelines](https://github.com/RIZAmohammadkhan/promptItApp/wiki/Contribution-Guidelines)
 - [Troubleshooting](https://github.com/RIZAmohammadkhan/promptItApp/wiki/Troubleshooting)
-- [FAQ](https://github.com/RIZAmohammadkhan/promptItApp/wiki/FAQ)
 - [About](https://github.com/RIZAmohammadkhan/promptItApp/wiki/About)
 )
 
@@ -28,9 +27,6 @@ Welcome to the Prompt-It app wiki! This is your starting point for learning ever
 ## Troubleshooting
 - **Common Issues**: Solutions to common problems users may encounter while using Prompt-It.
 - **Reporting New Issues**: How and where to report issues that aren't documented.
-
-## FAQ
-- **Frequently Asked Questions**: Answers to commonly asked questions about Prompt-It.
 
 ## About
 - **The Team**: Information about the creators and maintainers of Prompt-It.
